@@ -1,14 +1,14 @@
 import React from "react";
 import Navbar from "../../components/Navbar";
-import VehicleCard from "../../components/VehicleCard";
+
+import VehicleListing from "./VehicleListing";
 
 const VehiclePage = () => {
   return (
-    <>
+    <div>
       <Navbar />
-      {/* <VehicleCard />
-      <VehicleCard /> */}
-    </>
+      <VehicleListing />
+    </div>
   );
 };
 
